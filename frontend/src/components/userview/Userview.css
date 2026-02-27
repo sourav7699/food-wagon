@@ -1,0 +1,15 @@
+.user{
+  margin-top: 100px;
+}
+
+.userview img{
+  width: 15vw;
+  /* height: 50vh; */
+}
+.userview {
+  min-height: 100vh;        /* full screen height */
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  overflow-x: hidden;       /* prevent horizontal scroll */
+}

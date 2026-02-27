@@ -1,0 +1,104 @@
+.home-first {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  /* margin: 20px 0; */
+  padding: 30px;
+  background-color: #ffb30e;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+/* Card */
+.card-design {
+  max-width: 100%;
+  width: 100%;
+}
+
+.card-design .lower {
+  margin: 20px;
+}
+
+.card-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-form .location-icon {
+  color: gray;
+}
+
+/* Input */
+.address-input {
+  flex: 1;
+  min-width: 180px;
+  padding-left: 30px;
+  height: 40px;
+}
+
+/* Button */
+.buton {
+   width: auto;
+   height: 40px;
+  background-color: rgb(242, 114, 41);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  padding: 0 15px;
+  flex-shrink: 0;
+}
+
+/* Image responsiveness */
+.home-right img {
+  width: 30vw;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Left text */
+.home-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+
+.home-left .text {
+  width: 100%;
+}
+
+.home-left .text h1 {
+  color: white;
+  font-weight: 800;
+  font-size: 2.5rem;
+}
+
+/* ✅ Media Queries */
+@media (max-width: 992px) {
+  .home-left .text h1 {
+    font-size: 2rem;
+  }
+
+  .card-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .buton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .home-left .text h1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  .home-left .text h3 {
+    font-size: 1rem;
+    text-align: center;
+  }
+}
